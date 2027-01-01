@@ -1,0 +1,312 @@
+{
+ "en-US": {
+  "@EasyEnglishVideos": {
+   "read": 380,
+   "kept": 199,
+   "noCaptions": 0
+  },
+  "@DreamingEnglish": {
+   "read": 473,
+   "kept": 1,
+   "noCaptions": 357
+  },
+  "@ComprehensibleEnglish": {
+   "read": 182,
+   "kept": 6,
+   "noCaptions": 159
+  },
+  "@LearnEnglishwithBobtheCanadian": {
+   "read": 135,
+   "kept": 60,
+   "noCaptions": 41
+  },
+  "@Englishafterhours": {
+   "read": 145,
+   "kept": 0,
+   "noCaptions": 7
+  },
+  "@WickedGoodEnglish": {
+   "read": 29,
+   "kept": 0,
+   "noCaptions": 29
+  },
+  "@EnglishStoriesForAna": {
+   "read": 403,
+   "kept": 9,
+   "noCaptions": 345
+  },
+  "@englishwithmark_ci": {
+   "read": 54,
+   "kept": 0,
+   "noCaptions": 27
+  },
+  "@everydayenglishwithluke": {
+   "read": 207,
+   "kept": 0,
+   "noCaptions": 84
+  },
+  "total": {
+   "listed": 206,
+   "waiting": 69
+  }
+ },
+ "es-ES": {
+  "@EasySpanish": {
+   "read": 254,
+   "kept": 200,
+   "noCaptions": 0,
+   "otherAudio": {
+    "en-us": 4
+   }
+  },
+  "@DreamingSpanish": {
+   "read": 739,
+   "kept": 0,
+   "noCaptions": 13
+  },
+  "@spanishafterhours": {
+   "read": 168,
+   "kept": 60,
+   "noCaptions": 2,
+   "otherAudio": {
+    "en": 2
+   }
+  },
+  "@espanolconali": {
+   "read": 119,
+   "kept": 60,
+   "noCaptions": 2
+  },
+  "@spanishboostmila": {
+   "read": 71,
+   "kept": 60,
+   "noCaptions": 10
+  },
+  "@SpanishwithVicente": {
+   "read": 217,
+   "kept": 60,
+   "noCaptions": 93
+  },
+  "@HolaSpanish": {
+   "read": 896,
+   "kept": 44,
+   "noCaptions": 373
+  },
+  "@andrealamexicana": {
+   "read": 695,
+   "kept": 2,
+   "noCaptions": 523,
+   "otherAudio": {
+    "en-us": 1
+   }
+  },
+  "@spanishgitana": {
+   "read": 96,
+   "kept": 0,
+   "noCaptions": 96
+  },
+  "total": {
+   "listed": 206,
+   "waiting": 280
+  }
+ },
+ "fr-FR": {
+  "@EasyFrench": {
+   "read": 256,
+   "kept": 200,
+   "noCaptions": 0
+  },
+  "@pieceoffrench": {
+   "read": 63,
+   "kept": 60,
+   "noCaptions": 3
+  },
+  "@francaisavecnelly": {
+   "read": 107,
+   "kept": 60,
+   "noCaptions": 15
+  },
+  "@FrenchmorningswithElisa": {
+   "read": 112,
+   "kept": 60,
+   "noCaptions": 30,
+   "otherAudio": {
+    "en": 1
+   }
+  },
+  "@Dreaming-French": {
+   "read": 84,
+   "kept": 0,
+   "noCaptions": 3,
+   "otherAudio": {
+    "en": 3
+   }
+  },
+  "@elisabeth_hellofrench": {
+   "read": 67,
+   "kept": 60,
+   "noCaptions": 3
+  },
+  "@innerFrench": {
+   "read": 196,
+   "kept": 60,
+   "noCaptions": 129
+  },
+  "@FrenchComprehensibleInput": {
+   "read": 825,
+   "kept": 60,
+   "noCaptions": 758
+  },
+  "@frenchteachercarlitoo": {
+   "read": 61,
+   "kept": 60,
+   "noCaptions": 1
+  },
+  "total": {
+   "listed": 206,
+   "waiting": 414
+  }
+ },
+ "it-IT": {
+  "@EasyItalian": {
+   "read": 286,
+   "kept": 200,
+   "noCaptions": 0
+  },
+  "@lucreziaoddone": {
+   "read": 122,
+   "kept": 60,
+   "noCaptions": 6
+  },
+  "@podcastitaliano": {
+   "read": 454,
+   "kept": 0,
+   "noCaptions": 73,
+   "otherAudio": {
+    "en-us": 198
+   }
+  },
+  "@learnamo": {
+   "read": 415,
+   "kept": 60,
+   "noCaptions": 105
+  },
+  "@italianoautomatico": {
+   "read": 192,
+   "kept": 60,
+   "noCaptions": 1
+  },
+  "@ItalianoBello": {
+   "read": 297,
+   "kept": 1,
+   "noCaptions": 292
+  },
+  "@passioneitaliana": {
+   "read": 792,
+   "kept": 0,
+   "noCaptions": 517,
+   "otherAudio": {
+    "en-gb": 1
+   }
+  },
+  "@comprehensible-italian": {
+   "read": 37,
+   "kept": 0,
+   "noCaptions": 36
+  },
+  "@teacherstefano": {
+   "read": 97,
+   "kept": 60,
+   "noCaptions": 1
+  },
+  "total": {
+   "listed": 206,
+   "waiting": 235
+  }
+ },
+ "pt-BR": {
+  "@EasyPortugueseVideos": {
+   "read": 556,
+   "kept": 194,
+   "noCaptions": 0
+  },
+  "@SpeakingBrazilian": {
+   "read": 602,
+   "kept": 1,
+   "noCaptions": 415
+  },
+  "@BrazilianInput": {
+   "read": 34,
+   "kept": 0,
+   "noCaptions": 29
+  },
+  "@ImmerseInPortuguese": {
+   "read": 8,
+   "kept": 0,
+   "noCaptions": 8
+  },
+  "@BárbaraFromBrazilbfb": {
+   "read": 140,
+   "kept": 50,
+   "noCaptions": 65
+  },
+  "@profthaibr": {
+   "read": 166,
+   "kept": 60,
+   "noCaptions": 9
+  },
+  "@PortugueseWithSofia": {
+   "read": 108,
+   "kept": 43,
+   "noCaptions": 2,
+   "otherAudio": {
+    "en": 3
+   }
+  },
+  "@Portuguese_in_Context": {
+   "read": 25,
+   "kept": 0,
+   "noCaptions": 7
+  },
+  "@TeachYourselfPortuguese": {
+   "read": 124,
+   "kept": 43,
+   "noCaptions": 32
+  },
+  "total": {
+   "listed": 206,
+   "waiting": 185
+  }
+ },
+ "el-GR": {
+  "@EasyGreekVideos": {
+   "read": 636,
+   "kept": 289,
+   "noCaptions": 0
+  },
+  "@Linguatree": {
+   "read": 206,
+   "kept": 140,
+   "noCaptions": 29
+  },
+  "@DoYouSpeakGreek": {
+   "read": 487,
+   "kept": 190,
+   "noCaptions": 131
+  },
+  "@GreekComprehensibleInput": {
+   "read": 16,
+   "kept": 7,
+   "noCaptions": 0
+  },
+  "@LearnGreekNaturally": {
+   "read": 33,
+   "kept": 2,
+   "noCaptions": 31
+  },
+  "total": {
+   "listed": 377,
+   "waiting": 250
+  }
+ }
+}
