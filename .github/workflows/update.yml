@@ -1,0 +1,35 @@
+name: Atualizar lista de vídeos
+on:
+  schedule:
+    - cron: '20 9 * * *' # depois da meia-noite do Pacífico, quando o limite zera
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+      - name: Recuperar a lista anterior
+        run: |
+          mkdir -p out
+          if git fetch --depth=1 origin lista; then
+            git archive FETCH_HEAD | tar -x -C out
+          fi
+      - name: Montar a lista
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: dart build.dart out
+      - name: Publicar
+        # Sempre um commit só: os dados do YouTube não podem ficar no histórico.
+        run: |
+          cd out
+          git init -q -b lista
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q -m 'Atualiza a lista'
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" lista

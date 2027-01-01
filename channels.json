@@ -1,0 +1,106 @@
+{
+ "el-GR": {
+  "channels": [
+   {
+    "handle": "@EasyGreekVideos",
+    "captions": "image",
+    "topic": "daily",
+    "skip": [
+     "podcast",
+     "live",
+     "livestream",
+     "member",
+     "members",
+     "trailer"
+    ]
+   },
+   {
+    "handle": "@Linguatree",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@DoYouSpeakGreek",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@GreekComprehensibleInput",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@LearnGreekNaturally",
+    "captions": "track",
+    "topic": "lessons"
+   }
+  ],
+  "topics": [
+   {
+    "topic": "travel",
+    "words": [
+     "vlog",
+     "cinevlog",
+     "travel",
+     "trip",
+     "island",
+     "islands",
+     "village",
+     "beach",
+     "walk",
+     "walking",
+     "strolling",
+     "tour",
+     "city",
+     "ταξίδι",
+     "νησί",
+     "βόλτα"
+    ]
+   },
+   {
+    "topic": "lessons",
+    "words": [
+     "super easy greek",
+     "lesson",
+     "verb",
+     "verbs",
+     "grammar",
+     "vocabulary",
+     "words",
+     "phrases",
+     "alphabet",
+     "beginner",
+     "beginners",
+     "story",
+     "stories",
+     "pronunciation",
+     "tenses",
+     "μάθημα",
+     "ιστορία"
+    ]
+   }
+  ],
+  "pinned": {
+   "0Q9pQkSMIuc": "daily",
+   "PIFyPw7LZ5k": "daily",
+   "2cbcYMIi6oo": "daily",
+   "ruFgK_9n-kA": "daily",
+   "kNISmmu-TF8": "daily",
+   "IwGSQjsDsI8": "daily",
+   "AYcTKiJuunI": "travel",
+   "l6s-JbmQo0Y": "travel",
+   "JtpDlRWmOas": "travel",
+   "Bih8ZpC8wAc": "travel",
+   "g-CkSYMBgj4": "travel",
+   "zthVd4_XvzE": "travel",
+   "78_4cIInFBU": "travel",
+   "ODcydozkQb4": "travel",
+   "N6V8FjPecok": "travel",
+   "FYtqqfJdeIs": "lessons",
+   "pJDPWjFHAxE": "lessons",
+   "0ECpcxdWcCc": "lessons",
+   "9WTivPZkdjo": "lessons",
+   "TuYrUwXg16k": "lessons"
+  }
+ }
+}
