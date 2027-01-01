@@ -7,6 +7,7 @@ tocam em outros apps e têm legenda na língua.
 - `captions: "image"`: a legenda vem gravada na imagem; o canal inteiro é aceito.
 - `captions: "track"`: a legenda é conferida vídeo por vídeo, até 150 por dia.
 - `skip`: palavras no título que excluem o vídeo.
+- `only`: o título precisa ter uma destas palavras.
 - `topics`: palavras que definem o assunto; sem nenhuma, vale o `topic` do canal.
 - `pinned`: vídeos escolhidos à mão, com o assunto fixo.
 

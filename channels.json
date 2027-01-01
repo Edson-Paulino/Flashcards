@@ -11,7 +11,19 @@
      "livestream",
      "member",
      "members",
-     "trailer"
+     "trailer",
+     "politician",
+     "politicians",
+     "politics",
+     "election",
+     "elections",
+     "prime minister",
+     "protest",
+     "protests",
+     "protesting",
+     "covid",
+     "vaccinated",
+     "english video"
     ]
    },
    {
@@ -22,12 +34,19 @@
    {
     "handle": "@DoYouSpeakGreek",
     "captions": "track",
-    "topic": "lessons"
+    "topic": "lessons",
+    "skip": [
+     "spanish"
+    ]
    },
    {
     "handle": "@GreekComprehensibleInput",
     "captions": "track",
-    "topic": "lessons"
+    "topic": "lessons",
+    "only": [
+     "greek",
+     "ελληνικά"
+    ]
    },
    {
     "handle": "@LearnGreekNaturally",

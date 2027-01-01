@@ -129,13 +129,18 @@ Future<Map<String, List<Json>>> buildCatalogs(
     for (final c in settings['channels'] as List) {
       final channel = c as Json;
       final skip = channel['skip'] == null ? null : _pattern(channel['skip']);
+      final only = channel['only'] == null ? null : _pattern(channel['only']);
       final videos = await _channelVideos(channel['handle'] as String, get);
       var kept = 0;
       for (final v in videos) {
         final snippet = v['snippet'] as Json;
         final title = snippet['title'] as String;
         final id = v['id'] as String;
-        if (!_playable(v) || (skip?.hasMatch(title) ?? false)) continue;
+        if (!_playable(v) ||
+            (skip?.hasMatch(title) ?? false) ||
+            !(only?.hasMatch(title) ?? true)) {
+          continue;
+        }
         kept++;
         found.add((
           track: channel['captions'] == 'track',
