@@ -1,4 +1,681 @@
 {
+ "en-US": {
+  "max": 60,
+  "audio": true,
+  "skip": [
+   "politics",
+   "politician",
+   "politicians",
+   "president",
+   "election",
+   "elections",
+   "government",
+   "protest",
+   "protests",
+   "covid",
+   "coronavirus",
+   "vaccine",
+   "vaccinated",
+   "war",
+   "giveaway",
+   "q&a"
+  ],
+  "channels": [
+   {
+    "handle": "@EasyEnglishVideos",
+    "captions": "image",
+    "topic": "daily",
+    "max": 200,
+    "skip": [
+     "podcast",
+     "live",
+     "livestream",
+     "member",
+     "members",
+     "trailer"
+    ]
+   },
+   {
+    "handle": "@DreamingEnglish",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@ComprehensibleEnglish",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@LearnEnglishwithBobtheCanadian",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@Englishafterhours",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@WickedGoodEnglish",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@EnglishStoriesForAna",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@englishwithmark_ci",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@everydayenglishwithluke",
+    "captions": "track",
+    "topic": "daily"
+   }
+  ],
+  "topics": [
+   {
+    "topic": "travel",
+    "words": [
+     "travel",
+     "trip",
+     "vlog",
+     "beach",
+     "island",
+     "city",
+     "walk",
+     "walking",
+     "tour",
+     "village"
+    ]
+   },
+   {
+    "topic": "lessons",
+    "words": [
+     "lesson",
+     "grammar",
+     "verb",
+     "verbs",
+     "vocabulary",
+     "words",
+     "phrases",
+     "pronunciation",
+     "beginner",
+     "beginners",
+     "tenses",
+     "alphabet"
+    ]
+   }
+  ]
+ },
+ "es-ES": {
+  "max": 60,
+  "audio": true,
+  "skip": [
+   "politics",
+   "politician",
+   "politicians",
+   "president",
+   "election",
+   "elections",
+   "government",
+   "protest",
+   "protests",
+   "covid",
+   "coronavirus",
+   "vaccine",
+   "vaccinated",
+   "war",
+   "giveaway",
+   "q&a",
+   "política",
+   "políticos",
+   "presidente",
+   "elecciones",
+   "gobierno",
+   "protesta",
+   "protestas",
+   "guerra",
+   "vacuna",
+   "sorteo"
+  ],
+  "channels": [
+   {
+    "handle": "@EasySpanish",
+    "captions": "image",
+    "topic": "daily",
+    "max": 200,
+    "skip": [
+     "podcast",
+     "live",
+     "livestream",
+     "member",
+     "members",
+     "trailer"
+    ]
+   },
+   {
+    "handle": "@DreamingSpanish",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@spanishafterhours",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@espanolconali",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@spanishboostmila",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@SpanishwithVicente",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@HolaSpanish",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@andrealamexicana",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@spanishgitana",
+    "captions": "track",
+    "topic": "daily"
+   }
+  ],
+  "topics": [
+   {
+    "topic": "travel",
+    "words": [
+     "travel",
+     "trip",
+     "vlog",
+     "beach",
+     "island",
+     "city",
+     "walk",
+     "walking",
+     "tour",
+     "village",
+     "viaje",
+     "viajes",
+     "viajar",
+     "playa",
+     "isla",
+     "ciudad",
+     "paseo",
+     "pueblo",
+     "turismo"
+    ]
+   },
+   {
+    "topic": "lessons",
+    "words": [
+     "lesson",
+     "grammar",
+     "verb",
+     "verbs",
+     "vocabulary",
+     "words",
+     "phrases",
+     "pronunciation",
+     "beginner",
+     "beginners",
+     "tenses",
+     "alphabet",
+     "super easy spanish",
+     "lección",
+     "gramática",
+     "verbo",
+     "verbos",
+     "vocabulario",
+     "palabras",
+     "frases",
+     "pronunciación",
+     "principiantes"
+    ]
+   }
+  ]
+ },
+ "fr-FR": {
+  "max": 60,
+  "audio": true,
+  "skip": [
+   "politics",
+   "politician",
+   "politicians",
+   "president",
+   "election",
+   "elections",
+   "government",
+   "protest",
+   "protests",
+   "covid",
+   "coronavirus",
+   "vaccine",
+   "vaccinated",
+   "war",
+   "giveaway",
+   "q&a",
+   "politique",
+   "politiques",
+   "président",
+   "élection",
+   "élections",
+   "gouvernement",
+   "manifestation",
+   "grève",
+   "guerre",
+   "vaccin",
+   "concours"
+  ],
+  "channels": [
+   {
+    "handle": "@EasyFrench",
+    "captions": "image",
+    "topic": "daily",
+    "max": 200,
+    "skip": [
+     "podcast",
+     "live",
+     "livestream",
+     "member",
+     "members",
+     "trailer"
+    ]
+   },
+   {
+    "handle": "@pieceoffrench",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@francaisavecnelly",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@FrenchmorningswithElisa",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@Dreaming-French",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@elisabeth_hellofrench",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@innerFrench",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@FrenchComprehensibleInput",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@frenchteachercarlitoo",
+    "captions": "track",
+    "topic": "daily"
+   }
+  ],
+  "topics": [
+   {
+    "topic": "travel",
+    "words": [
+     "travel",
+     "trip",
+     "vlog",
+     "beach",
+     "island",
+     "city",
+     "walk",
+     "walking",
+     "tour",
+     "village",
+     "voyage",
+     "voyages",
+     "voyager",
+     "plage",
+     "île",
+     "ville",
+     "balade",
+     "visite"
+    ]
+   },
+   {
+    "topic": "lessons",
+    "words": [
+     "lesson",
+     "grammar",
+     "verb",
+     "verbs",
+     "vocabulary",
+     "words",
+     "phrases",
+     "pronunciation",
+     "beginner",
+     "beginners",
+     "tenses",
+     "alphabet",
+     "super easy french",
+     "leçon",
+     "grammaire",
+     "verbe",
+     "verbes",
+     "vocabulaire",
+     "mots",
+     "phrases",
+     "expressions",
+     "prononciation",
+     "débutant",
+     "débutants"
+    ]
+   }
+  ]
+ },
+ "it-IT": {
+  "max": 60,
+  "audio": true,
+  "skip": [
+   "politics",
+   "politician",
+   "politicians",
+   "president",
+   "election",
+   "elections",
+   "government",
+   "protest",
+   "protests",
+   "covid",
+   "coronavirus",
+   "vaccine",
+   "vaccinated",
+   "war",
+   "giveaway",
+   "q&a",
+   "politica",
+   "politici",
+   "presidente",
+   "elezioni",
+   "governo",
+   "protesta",
+   "guerra",
+   "vaccino"
+  ],
+  "channels": [
+   {
+    "handle": "@EasyItalian",
+    "captions": "image",
+    "topic": "daily",
+    "max": 200,
+    "skip": [
+     "podcast",
+     "live",
+     "livestream",
+     "member",
+     "members",
+     "trailer"
+    ]
+   },
+   {
+    "handle": "@lucreziaoddone",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@podcastitaliano",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@learnamo",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@italianoautomatico",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@ItalianoBello",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@passioneitaliana",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@comprehensible-italian",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@teacherstefano",
+    "captions": "track",
+    "topic": "lessons"
+   }
+  ],
+  "topics": [
+   {
+    "topic": "travel",
+    "words": [
+     "travel",
+     "trip",
+     "vlog",
+     "beach",
+     "island",
+     "city",
+     "walk",
+     "walking",
+     "tour",
+     "village",
+     "viaggio",
+     "viaggi",
+     "viaggiare",
+     "spiaggia",
+     "isola",
+     "città",
+     "passeggiata",
+     "borgo"
+    ]
+   },
+   {
+    "topic": "lessons",
+    "words": [
+     "lesson",
+     "grammar",
+     "verb",
+     "verbs",
+     "vocabulary",
+     "words",
+     "phrases",
+     "pronunciation",
+     "beginner",
+     "beginners",
+     "tenses",
+     "alphabet",
+     "super easy italian",
+     "lezione",
+     "grammatica",
+     "verbo",
+     "verbi",
+     "vocabolario",
+     "parole",
+     "frasi",
+     "pronuncia",
+     "principianti"
+    ]
+   }
+  ]
+ },
+ "pt-BR": {
+  "max": 60,
+  "audio": true,
+  "skip": [
+   "politics",
+   "politician",
+   "politicians",
+   "president",
+   "election",
+   "elections",
+   "government",
+   "protest",
+   "protests",
+   "covid",
+   "coronavirus",
+   "vaccine",
+   "vaccinated",
+   "war",
+   "giveaway",
+   "q&a",
+   "política",
+   "políticos",
+   "presidente",
+   "eleição",
+   "eleições",
+   "governo",
+   "protesto",
+   "protestos",
+   "guerra",
+   "vacina",
+   "sorteio"
+  ],
+  "channels": [
+   {
+    "handle": "@EasyPortugueseVideos",
+    "captions": "image",
+    "topic": "daily",
+    "max": 200,
+    "skip": [
+     "podcast",
+     "live",
+     "livestream",
+     "member",
+     "members",
+     "trailer"
+    ]
+   },
+   {
+    "handle": "@SpeakingBrazilian",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@BrazilianInput",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@ImmerseInPortuguese",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@BárbaraFromBrazilbfb",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@profthaibr",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@PortugueseWithSofia",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@Portuguese_in_Context",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@TeachYourselfPortuguese",
+    "captions": "track",
+    "topic": "lessons"
+   }
+  ],
+  "topics": [
+   {
+    "topic": "travel",
+    "words": [
+     "travel",
+     "trip",
+     "vlog",
+     "beach",
+     "island",
+     "city",
+     "walk",
+     "walking",
+     "tour",
+     "village",
+     "viagem",
+     "viagens",
+     "viajar",
+     "praia",
+     "ilha",
+     "cidade",
+     "passeio",
+     "turismo"
+    ]
+   },
+   {
+    "topic": "lessons",
+    "words": [
+     "lesson",
+     "grammar",
+     "verb",
+     "verbs",
+     "vocabulary",
+     "words",
+     "phrases",
+     "pronunciation",
+     "beginner",
+     "beginners",
+     "tenses",
+     "alphabet",
+     "super easy portuguese",
+     "aula",
+     "lição",
+     "gramática",
+     "verbo",
+     "verbos",
+     "vocabulário",
+     "palavras",
+     "frases",
+     "expressões",
+     "pronúncia",
+     "iniciantes"
+    ]
+   }
+  ]
+ },
  "el-GR": {
   "channels": [
    {

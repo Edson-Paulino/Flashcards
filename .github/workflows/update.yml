@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: '20 9 * * *' # depois da meia-noite do Pacífico, quando o limite zera
   workflow_dispatch:
+  push: # ao mudar os canais, a lista sai na hora
+    branches: [main]
+    paths: [channels.json, build.dart]
 permissions:
   contents: write
 concurrency: update
@@ -24,9 +27,12 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: dart build.dart out
       - name: Publicar
+        # Mesmo com erro em um canal, publica o que deu certo.
+        if: success() || failure()
         # Sempre um commit só: os dados do YouTube não podem ficar no histórico.
         run: |
           cd out
+          test -f status.json
           git init -q -b lista
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
