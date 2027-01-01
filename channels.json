@@ -18,7 +18,10 @@
    "vaccinated",
    "war",
    "giveaway",
-   "q&a"
+   "q&a",
+   "protesting",
+   "demonstration",
+   "swear"
   ],
   "channels": [
    {
@@ -36,11 +39,6 @@
     ]
    },
    {
-    "handle": "@DreamingEnglish",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
     "handle": "@ComprehensibleEnglish",
     "captions": "track",
     "topic": "lessons"
@@ -51,27 +49,27 @@
     "topic": "lessons"
    },
    {
-    "handle": "@Englishafterhours",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
-    "handle": "@WickedGoodEnglish",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
     "handle": "@EnglishStoriesForAna",
     "captions": "track",
     "topic": "lessons"
    },
    {
-    "handle": "@englishwithmark_ci",
+    "handle": "@englishwnolan",
     "captions": "track",
     "topic": "daily"
    },
    {
-    "handle": "@everydayenglishwithluke",
+    "handle": "@StruveEnglish",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@LookandLearnEnglish",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@leo-englishpodcast",
     "captions": "track",
     "topic": "daily"
    }
@@ -140,7 +138,10 @@
    "protestas",
    "guerra",
    "vacuna",
-   "sorteo"
+   "sorteo",
+   "protesting",
+   "demonstration",
+   "swear"
   ],
   "channels": [
    {
@@ -156,11 +157,6 @@
      "members",
      "trailer"
     ]
-   },
-   {
-    "handle": "@DreamingSpanish",
-    "captions": "track",
-    "topic": "daily"
    },
    {
     "handle": "@spanishafterhours",
@@ -186,16 +182,6 @@
     "handle": "@HolaSpanish",
     "captions": "track",
     "topic": "lessons"
-   },
-   {
-    "handle": "@andrealamexicana",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
-    "handle": "@spanishgitana",
-    "captions": "track",
-    "topic": "daily"
    }
   ],
   "topics": [
@@ -282,7 +268,10 @@
    "grève",
    "guerre",
    "vaccin",
-   "concours"
+   "concours",
+   "protesting",
+   "demonstration",
+   "swear"
   ],
   "channels": [
    {
@@ -311,11 +300,6 @@
    },
    {
     "handle": "@FrenchmorningswithElisa",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
-    "handle": "@Dreaming-French",
     "captions": "track",
     "topic": "daily"
    },
@@ -422,7 +406,10 @@
    "governo",
    "protesta",
    "guerra",
-   "vaccino"
+   "vaccino",
+   "protesting",
+   "demonstration",
+   "swear"
   ],
   "channels": [
    {
@@ -445,11 +432,6 @@
     "topic": "daily"
    },
    {
-    "handle": "@podcastitaliano",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
     "handle": "@learnamo",
     "captions": "track",
     "topic": "lessons"
@@ -460,24 +442,24 @@
     "topic": "daily"
    },
    {
-    "handle": "@ItalianoBello",
-    "captions": "track",
-    "topic": "lessons"
-   },
-   {
-    "handle": "@passioneitaliana",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
-    "handle": "@comprehensible-italian",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
     "handle": "@teacherstefano",
     "captions": "track",
     "topic": "lessons"
+   },
+   {
+    "handle": "@elisasitalian",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@joyoflanguages.italian",
+    "captions": "track",
+    "topic": "daily"
+   },
+   {
+    "handle": "@italiando-learnitalian",
+    "captions": "track",
+    "topic": "daily"
    }
   ],
   "topics": [
@@ -563,7 +545,10 @@
    "protestos",
    "guerra",
    "vacina",
-   "sorteio"
+   "sorteio",
+   "protesting",
+   "demonstration",
+   "swear"
   ],
   "channels": [
    {
@@ -581,21 +566,6 @@
     ]
    },
    {
-    "handle": "@SpeakingBrazilian",
-    "captions": "track",
-    "topic": "lessons"
-   },
-   {
-    "handle": "@BrazilianInput",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
-    "handle": "@ImmerseInPortuguese",
-    "captions": "track",
-    "topic": "daily"
-   },
-   {
     "handle": "@BárbaraFromBrazilbfb",
     "captions": "track",
     "topic": "daily"
@@ -611,14 +581,24 @@
     "topic": "daily"
    },
    {
-    "handle": "@Portuguese_in_Context",
+    "handle": "@TeachYourselfPortuguese",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@PortugueseWithTiago",
+    "captions": "track",
+    "topic": "lessons"
+   },
+   {
+    "handle": "@PedroBRPortuguese",
     "captions": "track",
     "topic": "daily"
    },
    {
-    "handle": "@TeachYourselfPortuguese",
+    "handle": "@LearnBrazilianese",
     "captions": "track",
-    "topic": "lessons"
+    "topic": "daily"
    }
   ],
   "topics": [
